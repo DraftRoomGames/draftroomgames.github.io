@@ -1,0 +1,26 @@
+{
+  "landmarks|Great Pyramid of Giza": {
+    "asset": "verified-pyramid.webp",
+    "creator": "Douwe C. van der Zee",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+    "evidence": "Individual Wikimedia Commons file page confirms author and license; checked 2026-12-14. Cached image visually inspected; resized and WebP converted; derivative retained under same license."
+  },
+  "landmarks|Colosseum": {
+    "asset": "verified-colosseum.webp",
+    "creator": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "evidence": "Individual Wikimedia Commons file page confirms author and license; checked 2026-12-14. Cached image visually inspected; resized and WebP converted; derivative retained under same license."
+  },
+  "landmarks|Stonehenge": {
+    "asset": "verified-stonehenge.webp",
+    "creator": "garethwiscombe",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+    "evidence": "Individual Wikimedia Commons file page confirms author and license; checked 2026-12-14. Cached image visually inspected; resized and WebP converted; derivative retained under same license."
+  }
+}

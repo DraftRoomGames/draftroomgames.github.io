@@ -1,0 +1,19 @@
+{
+  "name": "draft-room",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two-player fictional-credit live auction game",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "test:security": "firebase emulators:exec --only database --project demo-draftroom-security 'node tests/test-security-rules.cjs'"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "5.0.0",
+    "firebase": "12.10.0",
+    "firebase-tools": "15.39.0"
+  }
+}
