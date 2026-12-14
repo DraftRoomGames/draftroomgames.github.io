@@ -1,0 +1,322 @@
+{
+  "superpowers|Lightning manipulation": {
+    "asset": "969c8e28be47dc2b57e0.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Cinematic anonymous figure directing lightning on a storm-wracked rocky plateau; no IP reference.",
+    "creationPromptSummary": "Cinematic anonymous figure directing lightning on a storm-wracked rocky plateau; no IP reference.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Gravity manipulation": {
+    "asset": "f3d796c6144c5b0e1291.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Levitation vortex in an original stone courtyard, anonymous figure; no IP reference.",
+    "creationPromptSummary": "Levitation vortex in an original stone courtyard, anonymous figure; no IP reference.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Teleportation": {
+    "asset": "442a741bfb059e8bf0fe.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original portals connecting snowy forest and golden desert, anonymous traveler.",
+    "creationPromptSummary": "Original portals connecting snowy forest and golden desert, anonymous traveler.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Time manipulation": {
+    "asset": "71b7e15ec25ad53bd12e.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Clocktower plaza with suspended raindrops and antique mechanisms.",
+    "creationPromptSummary": "Clocktower plaza with suspended raindrops and antique mechanisms.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Fire manipulation": {
+    "asset": "70ab84cb3806e6c9a733.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous person directing flame and ash in volcanic caldera.",
+    "creationPromptSummary": "Anonymous person directing flame and ash in volcanic caldera.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Flight": {
+    "asset": "b9473078fdf2e9c19f80.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous person in flight above cloudscape and coastal cliffs.",
+    "creationPromptSummary": "Anonymous person in flight above cloudscape and coastal cliffs.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Water manipulation": {
+    "asset": "b3f5afc372ba99426856.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous person suspending a spiraling ocean wave.",
+    "creationPromptSummary": "Anonymous person suspending a spiraling ocean wave.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Ice manipulation": {
+    "asset": "210a5769588ccc180a5b.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous person sculpting translucent ice crystals.",
+    "creationPromptSummary": "Anonymous person sculpting translucent ice crystals.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "properties|Malibu Oceanfront Mansion": {
+    "asset": "342345d251285e16ea5c.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Entirely imaginary Malibu oceanfront home, cedar and limestone, infinity pool, sunset.",
+    "creationPromptSummary": "Entirely imaginary Malibu oceanfront home, cedar and limestone, infinity pool, sunset.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "properties|Manhattan Skyline Penthouse": {
+    "asset": "9c2363615208e6466999.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Entirely imaginary penthouse with Central Park view and terrace.",
+    "creationPromptSummary": "Entirely imaginary penthouse with Central Park view and terrace.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "properties|Banff Mountain Cabin Estate": {
+    "asset": "73d813934278a82b116f.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Entirely imaginary mountain forest cabin with wooden architecture, warm lighting and evergreen mountain views.",
+    "creationPromptSummary": "Entirely imaginary mountain forest cabin with wooden architecture, warm lighting and evergreen mountain views.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "movies|Interstellar": {
+    "asset": "4c68685f22c4e2c6308e.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original tiny scientific spacecraft approaching a gravitationally lensed black hole; no copied film scene or craft.",
+    "creationPromptSummary": "Original tiny scientific spacecraft approaching a gravitationally lensed black hole; no copied film scene or craft.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "movies|Inception": {
+    "asset": "a266034d031fea0c2bbf.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original unreal city square with intersecting gravity planes and staircases; no copied film scene.",
+    "creationPromptSummary": "Original unreal city square with intersecting gravity planes and staircases; no copied film scene.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "movies|Titanic": {
+    "asset": "522a247289eab4f29e50.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original historical marine scene of early twentieth-century ocean liner near icebergs; no actors or film recreation.",
+    "creationPromptSummary": "Original historical marine scene of early twentieth-century ocean liner near icebergs; no actors or film recreation.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "movies|Jurassic Park": {
+    "asset": "4e777c545d452c634b48.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original natural history rendering of a generic tyrannosaur in a Cretaceous forest, not the movie creature design.",
+    "creationPromptSummary": "Original natural history rendering of a generic tyrannosaur in a Cretaceous forest, not the movie creature design.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "movies|The Matrix": {
+    "asset": "f4024bf55ce76a827dec.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original futuristic glass data maze, anonymous pedestrian; no franchise characters or glyphs.",
+    "creationPromptSummary": "Original futuristic glass data maze, anonymous pedestrian; no franchise characters or glyphs.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Super strength": {
+    "asset": "7e6f43a3b5b58affbc92.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous person lifts a vast stone slab, original quarry scene.",
+    "creationPromptSummary": "Anonymous person lifts a vast stone slab, original quarry scene.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Super speed": {
+    "asset": "8484745c8402db8fcdf5.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous runner and light trails on a deserted mountain road.",
+    "creationPromptSummary": "Anonymous runner and light trails on a deserted mountain road.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Telekinesis": {
+    "asset": "c7666c27bfe8437b8a16.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous person suspends books and furniture in an original library scene.",
+    "creationPromptSummary": "Anonymous person suspends books and furniture in an original library scene.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Invisibility": {
+    "asset": "19e42aec2fb6079131b1.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Transparent human outline distorted by rain in an original urban alley.",
+    "creationPromptSummary": "Transparent human outline distorted by rain in an original urban alley.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Wind manipulation": {
+    "asset": "eb6bfca6196980d76b62.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous distant figure and tornado of leaves in grassland.",
+    "creationPromptSummary": "Anonymous distant figure and tornado of leaves in grassland.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Healing": {
+    "asset": "a6b03c6f7f80119deba3.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Glowing amber filaments around anonymous palm, plants flourishing.",
+    "creationPromptSummary": "Glowing amber filaments around anonymous palm, plants flourishing.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Light manipulation": {
+    "asset": "57aceab917a3f61a9ea3.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous figure splitting sunlight into colored beams inside cavern.",
+    "creationPromptSummary": "Anonymous figure splitting sunlight into colored beams inside cavern.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Plant manipulation": {
+    "asset": "d6bcc98b37d13ebe3fb4.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original greenhouse with vines and rapid plant growth.",
+    "creationPromptSummary": "Original greenhouse with vines and rapid plant growth.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "properties|Japanese Zen Courtyard Estate": {
+    "asset": "edaa278a102d2b054204.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Imaginary Kyoto-inspired estate and serene koi courtyard.",
+    "creationPromptSummary": "Imaginary Kyoto-inspired estate and serene koi courtyard.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "properties|Greek Island Cliffside Villa": {
+    "asset": "6a58f1b4e1e95e475b9a.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Imaginary Mediterranean cliffside villa and infinity pool.",
+    "creationPromptSummary": "Imaginary Mediterranean cliffside villa and infinity pool.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "gaming_setups|Triple-monitor racing cockpit": {
+    "asset": "b264cafa2ef231899561.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original unbranded triple-display racing cockpit and sim-racing seat.",
+    "creationPromptSummary": "Original unbranded triple-display racing cockpit and sim-racing seat.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Shadow manipulation": {
+    "asset": "fd14f068f89799a78b61.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original anonymous figure and a swirling shadow in a ruined archway.",
+    "creationPromptSummary": "Original anonymous figure and a swirling shadow in a ruined archway.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "properties|Maldives Overwater Villa": {
+    "asset": "542203ba2256a604e84d.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Imaginary overwater villa in tropical lagoon.",
+    "creationPromptSummary": "Imaginary overwater villa in tropical lagoon.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "superpowers|Force fields": {
+    "asset": "7e45646ee141159da920.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Anonymous figure producing protective field of energy.",
+    "creationPromptSummary": "Anonymous figure producing protective field of energy.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "properties|Swiss Alps Luxury Chalet": {
+    "asset": "bf61e83c72627c7d16fd.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original chalet design set in snow-covered alpine landscape.",
+    "creationPromptSummary": "Original chalet design set in snow-covered alpine landscape.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "properties|Tropical Bali Jungle Villa": {
+    "asset": "ae297e9199b5a9db3231.webp",
+    "creator": "DraftRoom / AI-assisted original concept illustration",
+    "license": "Original concept graphic; no third-party reference assets or characters; no exclusive copyright asserted in machine-generated material",
+    "source": "tools/original-concepts.json",
+    "evidence": "Generated with built-in image generation, no reference images, visually reviewed before inclusion. Original tropical villa with a jungle setting.",
+    "creationPromptSummary": "Original tropical villa with a jungle setting.",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  }
+}

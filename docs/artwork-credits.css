@@ -1,0 +1,5 @@
+.art-credit-search{width:100%;max-width:38rem;border:1px solid var(--line,#322);background:var(--surface,#eeece4);color:inherit;border-radius:0;padding:.8rem;font:inherit;margin:.5rem 0}
+.art-credit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1rem;margin:1.2rem 0}
+.art-credit{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;border-top:1px solid var(--line,#a6a093);padding:12px 0;align-items:start}
+.art-credit img{width:88px;height:84px;object-fit:contain;background:rgba(127,127,127,.08)}
+.art-credit strong{font-size:1.02rem}.art-credit p{margin:.2rem 0;font-size:.85rem;overflow-wrap:anywhere}.art-credit small{display:block;font-size:.75rem;margin:.35rem 0;overflow-wrap:anywhere}.art-credit summary{font-size:.75rem;cursor:pointer}

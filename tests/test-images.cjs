@@ -14,7 +14,15 @@ for(const key of expect){
  const bytes=fs.readFileSync('docs/artwork/'+row.asset);
  assert.equal(bytes.subarray(0,4).toString(),'RIFF',key);
  assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),row.sha256,key);
- if(row.status==='verified-third-party')assert(row.licenseUrl?.startsWith('https://creativecommons.org/'),key);
+ if(row.status==='verified-third-party'){
+  assert(/^https:\/\/creativecommons\.org\/(?:licenses\/(?:by|by-sa)\/[234]\.0|publicdomain\/(?:zero|mark)\/1\.0)\/$/.test(row.licenseUrl),key);
+  assert(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(row.source),key);
+  if(row.sourceRevision){
+   assert(/^https:\/\/commons\.wikimedia\.org\/w\/index\.php\?oldid=\d+$/.test(row.sourceRevision),key);
+   assert(/^[a-f0-9]{40}$/.test(row.sourceFileSha1),key);
+   assert(row.verificationMethod&&row.sourceTitle&&row.verificationDate&&row.rightsNotes,key);
+  }
+ }
 }
 assert.deepEqual(new Set(fs.readdirSync('docs/artwork')),new Set(Object.values(inventory).map(x=>x.asset)));
 assert(!fs.existsSync('docs/image-cache')&&!fs.existsSync('docs/expanded-images'));
@@ -30,4 +38,12 @@ function media(dir){for(const ent of fs.readdirSync(dir,{withFileTypes:true})){c
  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'),brand[ent.name]);
 }}
 media('docs');
+const credits=JSON.parse(fs.readFileSync('docs/artwork-credits-data.json'));
+const credited=Object.values(inventory).filter(x=>x.status==='verified-third-party');
+assert.equal(credits.statistics['verified-third-party'],credited.length);
+assert.equal(credits.statistics.original,expect.size-credited.length);
+const creditByAsset=new Map(credits.assets.map(x=>[x.asset,x]));
+for(const row of credited){const a=creditByAsset.get(row.asset);assert(a&&a.creator===row.creator&&a.license===row.license&&a.source===row.source);assert(a.uses.some(x=>x.category===row.category&&x.name===row.name));}
+assert.equal(creditByAsset.size,new Set(credited.map(x=>x.asset)).size);
+
 console.log('PASS: '+expect.size+' complete image associations, verified inventory and byte hashes, local-only delivery, no obsolete image sources.');

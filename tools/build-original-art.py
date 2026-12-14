@@ -14,6 +14,7 @@ F=lambda n:ImageFont.truetype(str(FONT/'Fraunces_700Bold.ttf'),n)
 M=lambda n:ImageFont.truetype(str(FONT/'DMMono_400Regular.ttf'),n)
 palettes=[('#203c43','#7cb3af','#e7c772','#f6ebd3'),('#482a35','#e39b72','#d1b45f','#f9e9d6'),('#263a33','#91aa78','#e6af63','#f5eed5'),('#28344b','#94acc6','#e6bd65','#f9e8d4'),('#613e2d','#d89e6a','#f0c567','#fcf0dd'),('#3a314d','#bba2c9','#e4ae70','#f6ede0'),('#303735','#c8a66b','#a6c4b7','#f6edd8')]
 licensed=json.loads((ROOT/'tools/verified-art.json').read_text())
+concepts=json.loads((ROOT/'tools/original-concepts.json').read_text()) if (ROOT/'tools/original-concepts.json').exists() else {}
 def family(cat,text):
  if cat.startswith('music'):return 'sound'
  if cat in ('movies','tv'):return 'cinema'
@@ -199,6 +200,8 @@ def main():
   rid=hashlib.sha256(key.encode()).hexdigest()[:20]
   if key in licensed:
    v=licensed[key];filename=v['asset'];entry={**row,**v,'status':'verified-third-party'}
+  elif key in concepts:
+   v=concepts[key];filename=v['asset'];entry={**row,**v,'status':'original'}
   else:
    filename=rid+'.webp'
    if not (OUT/filename).exists():generate(row,OUT/filename);created+=1
@@ -207,5 +210,9 @@ def main():
   entry['sha256']=hashlib.sha256(f.read_bytes()).hexdigest();inventory[key]=entry
  (ROOT/'docs/artwork-index.js').write_text('window.DraftArtwork='+json.dumps({k:v['asset'] for k,v in inventory.items()},ensure_ascii=False,separators=(',',':'))+';\n')
  (ROOT/'docs/artwork-licenses.json').write_text(json.dumps(inventory,ensure_ascii=False,separators=(',',':'))+'\n')
+ # Remove superseded local files, never resurrect retired source images.
+ used={v['asset'] for v in inventory.values()}
+ for p in OUT.glob('*.webp'):
+  if p.name not in used:p.unlink()
  print('Artwork entries:',len(inventory),'new originals:',created,'licensed:',sum(v['status']=='verified-third-party' for v in inventory.values()))
 if __name__=='__main__':main()
