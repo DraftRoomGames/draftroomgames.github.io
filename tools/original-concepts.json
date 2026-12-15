@@ -318,5 +318,1415 @@
     "creationPromptSummary": "Original tropical villa with a jungle setting.",
     "verificationDate": "2026-12-14",
     "rightsNotes": "Nonofficial conceptual visualization; not an actual property photograph or official movie artwork. No recognizable franchise character or artwork requested."
+  },
+  "movies|The Dark Knight": {
+    "asset": "06cdb75d0af17ae1f575.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Rainy city streets and a single searchlight",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Back to the Future": {
+    "asset": "49895d6e0479ef811193.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A mechanical clock and orbiting time ticks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Truman Show": {
+    "asset": "b392901f63d1cd704af5.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An open doorway against an abstract blue horizon",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Lord of the Rings: The Return of the King": {
+    "asset": "131e13acecb0ba8f4c69.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Mountain peaks and a distant golden crown",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Avengers: Infinity War": {
+    "asset": "db88324abfaf2fec747e.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An abstract celestial alignment of luminous planets",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Pirates of the Caribbean: The Curse of the Black Pearl": {
+    "asset": "0a09833af5837626a02f.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An antique sailing ship crossing choppy water",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Prestige": {
+    "asset": "51debab1b7f70e9d1b7d.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A stage illusion of two offset luminous rings",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Spider-Man: Into the Spider-Verse": {
+    "asset": "fe84f86f2cd5b7488f9a.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Overlapping city planes in an abstract perspective",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Toy Story": {
+    "asset": "1b751a59eca7aff794c3.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A collection of unbranded wooden geometric toys",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Finding Nemo": {
+    "asset": "39fca8a9be5238a336e2.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A reef scene with a naturally patterned school of fish",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Lion King": {
+    "asset": "00444f550ee4c4954edd.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An African savanna and a distant natural lion silhouette",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|WALL-E": {
+    "asset": "e2d8ce9d7f8be5147dcd.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A discarded unbranded mechanical assembly and leaves",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Princess Bride": {
+    "asset": "966567b96c79d5b423af.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A distant fairytale castle and a flower",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Godfather": {
+    "asset": "3a135ccef19041375df7.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A chess king on a shadowed board",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Godfather Part II": {
+    "asset": "75c73e24823c81278abc.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Two chess crowns separated across a board",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|12 Angry Men": {
+    "asset": "4d9713cfeb1ab4bc6b5c.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Twelve chairs around a jury-room table",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Parasite": {
+    "asset": "061e3bb407fd82780740.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Two stairways built on contrasting elevations",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Whiplash": {
+    "asset": "c2cd8f358863132e333e.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A generic brass cymbal and acoustic jazz drum set",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Good Will Hunting": {
+    "asset": "6b37714577b3468c2477.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An original chalkboard of geometric mathematics",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Social Network": {
+    "asset": "f9348a30b6f632bbc35d.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Intersecting nodes in an abstract social network",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Grand Budapest Hotel": {
+    "asset": "d88d370013f7c47fcba4.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independently designed symmetrical European hotel",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Memento": {
+    "asset": "2c3b4b443b941298026c.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Scattered empty photographs and handwritten question marks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Dunkirk": {
+    "asset": "9d2884680118412468cc.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A distant coastal horizon and small silhouettes of boats",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Oppenheimer": {
+    "asset": "b74d6e40dfc568ad2921.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An abstract atom and expanding scientific waves",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Arrival": {
+    "asset": "032299b8b5bc214e37fb.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An anonymous astronomical alignment and radio waves",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Blade Runner 2049": {
+    "asset": "9bdabd2877c306321699.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An original futuristic industrial city skyline",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Lord of the Rings: The Fellowship of the Ring": {
+    "asset": "3d8076d9dc1eb8dc33ee.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A mountain trail and unadorned bronze ring",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Lord of the Rings: The Two Towers": {
+    "asset": "2da2c9b02c138fd08e11.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Two unrelated medieval stone towers",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Star Wars: A New Hope": {
+    "asset": "e6b297d10fe56dd6a608.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independently composed double-star system and distant moon",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Empire Strikes Back": {
+    "asset": "c3bc508030411282b34b.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A stark, snowy imaginary mountain horizon",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Return of the Jedi": {
+    "asset": "34a06d6304e8cc4ea918.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Ancient woodland and distant planets",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Raiders of the Lost Ark": {
+    "asset": "37a7a0cf3540ebade66c.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Ancient archaeological columns and a compass",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Jaws": {
+    "asset": "0866a2a20463609e478a.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An original natural shark silhouette below the ocean surface",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|E.T.": {
+    "asset": "6aec71d5a6572cebc118.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A night sky, planets and a small forest silhouette",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Alien": {
+    "asset": "cd03f668333b23002062.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Distant planets in an empty, dark expanse",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Aliens": {
+    "asset": "467074098838f13c9d44.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A generic industrial pressure chamber",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Terminator 2: Judgment Day": {
+    "asset": "b8689baf2b128f0e2e9b.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An abstract metal gear mechanism",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Toy Story 3": {
+    "asset": "0dbdeeca876642f17267.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Generic wooden blocks and small toy objects",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Up": {
+    "asset": "90e81a3dc2e76cec5559.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Colorful balloon shapes above a rolling hill",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Ratatouille": {
+    "asset": "dfc4c4c9248402856893.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Unbranded kitchen cookware and fresh ingredients",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Inside Out": {
+    "asset": "eff56e650cdc5d356479.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Colored geometric nodes representing emotions",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Coco": {
+    "asset": "70dcd45707032288b043.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Abstract musical instruments and flowers",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Spirited Away": {
+    "asset": "be79f78bc7327073716e.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independently designed lantern-lit shrine entrance",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Princess Mononoke": {
+    "asset": "914fc3fe20ac46751680.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A dense old-growth forest with animal tracks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Your Name": {
+    "asset": "61234e302679eae1d4ce.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A comet streak across a dusk sky",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Suzume": {
+    "asset": "eba9a52033e57b2c6cc4.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A solitary open doorway on an abstract hillside",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Howl's Moving Castle": {
+    "asset": "a5d4ded157525367798f.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An imaginary stone castle on rolling hills",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Spider-Man: Across the Spider-Verse": {
+    "asset": "a0fb91fbb94ba72ec124.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Interwoven urban geometry, no costumes or logos",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Avengers": {
+    "asset": "d11a360bae6c3ed74ed0.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An alignment of different celestial bodies",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Guardians of the Galaxy": {
+    "asset": "09262cdb8bd431ae130d.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An imaginary star cluster with a musical waveform",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Iron Man": {
+    "asset": "e42f60a7e4710db31290.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Abstract metal circuitry and a luminous core",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Black Panther": {
+    "asset": "bdec50b5670a7cb780d5.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A natural panther silhouette amidst foliage",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Logan": {
+    "asset": "df40552e8a1cf0a3dddc.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An abstract mountain road, no character likeness",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Dune": {
+    "asset": "ae6facdb6b8766ecfe50.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Wind-carved desert dunes and a distant sun",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Dune: Part Two": {
+    "asset": "5f7895b44a4c1351afab.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent high-contrast desert vista",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Mad Max: Fury Road": {
+    "asset": "832ae951387b5c78c58c.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A dusty road crossing sand dunes",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Top Gun: Maverick": {
+    "asset": "61b083d0f552308b8827.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Two unbranded aircraft silhouettes above clouds",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Gladiator": {
+    "asset": "f1b729cd708562f332f4.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Roman stone arches and a laurel branch",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Martian": {
+    "asset": "7118bfb3b37f26faced1.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A red planet and independent orbital diagram",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Incredibles": {
+    "asset": "86e3b7f587950b8f5f3d.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A set of four abstract energy motifs",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Iron Giant": {
+    "asset": "7bea739d03865e68c2e2.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A collection of oversize mechanical gears",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Fantastic Mr. Fox": {
+    "asset": "4657388f43602a0fed5e.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A natural fox in an autumn woodland",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The King's Speech": {
+    "asset": "1e06c375191bc4350d9a.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An antique microphone and acoustic waves",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Imitation Game": {
+    "asset": "d40b474be81807a0bd2c.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An abstract cipher grid and mechanical dials",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Moneyball": {
+    "asset": "8dd6480e3e81ae3540cc.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A generic baseball diamond and simple data marks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Ford v Ferrari": {
+    "asset": "1165f8f6d1d030dbe295.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An unbranded racetrack and checkered finish",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|A Beautiful Mind": {
+    "asset": "cd137bb0f415fc55c90e.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A board of original geometric mathematical marks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Sixth Sense": {
+    "asset": "9c3dae9ff3493a7a937d.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A half-open door casting a thin line of light",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Catch Me If You Can": {
+    "asset": "65b67630263a248b8a94.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An abstract commercial air route and travel document",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Ocean's Eleven": {
+    "asset": "b675fc2a45f2a56175f5.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A table of original geometric game tokens",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Knives Out": {
+    "asset": "0211a9e6e8f897235816.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A shadowed tabletop of clues, without copied props",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Batman": {
+    "asset": "de60e6e62457f3ed910b.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Rain on an original industrial city skyline",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Rocky": {
+    "asset": "9e44d51f99d274fd0cfb.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A generic boxing training ring",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Creed": {
+    "asset": "f7e3a6d222bf4c71d6a8.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent boxing gym motif",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Sound of Music": {
+    "asset": "d11e4805376177e6ef3b.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A green mountain landscape and musical marks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Casablanca": {
+    "asset": "2bff3a8e03e1f4899bdc.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independently imagined vintage airport and moonlight",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Wizard of Oz": {
+    "asset": "92632a2b6fd0b05787f0.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A yellow path through abstract green hills",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|2001: A Space Odyssey": {
+    "asset": "e32eb4ec144b9d10b114.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Independently drawn planets and orbital tracks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Apollo 13": {
+    "asset": "9db25cc5de0166ab839e.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent lunar orbital diagram",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Hidden Figures": {
+    "asset": "f3045d793e92757a3550.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Original mathematics and orbital plotting",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Little Women": {
+    "asset": "72a36ea5ead8face24c5.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Original writing desk with papers and flowers",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Pride & Prejudice": {
+    "asset": "271388d92f9a8fa1ba48.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A country manor inspired by generic historic architecture",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|La La Land": {
+    "asset": "ac45c60d1a2fd77b530f.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A piano keyboard, crescent and music staves",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Soul": {
+    "asset": "dd2d0f6bc2e2f8ad8002.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An abstract piano and warm musical notes",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Encanto": {
+    "asset": "b89ce4f418c232e275d3.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A colorful original tropical courtyard",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Zootopia": {
+    "asset": "5969578f7bc5172f8d62.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A lively original city skyline and animal tracks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Lego Movie": {
+    "asset": "bf6b08e3067081b9677a.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Unbranded geometric blocks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Wild Robot": {
+    "asset": "a9f1f77f19d3557c74d8.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A gear and new green leaves",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Avengers: Endgame": {
+    "asset": "75cb242fc9edae69e94c.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Abstract gravitational waves around planets",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Spider-Man: No Way Home": {
+    "asset": "8b218934ad66f104cb83.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Overlapping architectural perspectives",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Spider-Man 2": {
+    "asset": "b7e564befe87e8fd0e65.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent urban skyline",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Captain America: The Winter Soldier": {
+    "asset": "dda0d9379b107132a318.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A winter industrial skyline, no insignia",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Thor: Ragnarok": {
+    "asset": "7d865b22e0e9bf9f6fea.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A thunderstorm above abstract hills",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Black Panther: Wakanda Forever": {
+    "asset": "2fee3e8dcfdf1a1e1e7b.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A tropical woodland and natural river",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Guardians of the Galaxy Vol. 3": {
+    "asset": "0011ef361f88c0db8e37.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An arrangement of original colorful planets",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Doctor Strange": {
+    "asset": "f29e5662a8062f5c640c.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Independent abstract geometric portals",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Deadpool & Wolverine": {
+    "asset": "dac6e1eff30c71b4f32c.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Two contrasting abstract game pieces",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Shrek": {
+    "asset": "ee97397aecd5d29134c4.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A misty wooded marsh and distant independent castle",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Shrek 2": {
+    "asset": "db6a8c4922d1de871913.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An original fairytale town and castle",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Kung Fu Panda": {
+    "asset": "5fc137e62bfbb8d630a0.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A natural bamboo forest with animal tracks",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Kung Fu Panda 2": {
+    "asset": "423183961d81f52f1ab7.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An original lantern-lit mountain temple",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|How to Train Your Dragon": {
+    "asset": "744a330b7cc895bcc925.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent wild mountain and wing-like cloud formations",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Frozen": {
+    "asset": "db829c6493fbe9748fa8.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An alpine scene with ice crystal forms",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Moana": {
+    "asset": "4a0473ee3f25c1357e48.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A simple sailing canoe on an original tropical horizon",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Super Mario Bros. Movie": {
+    "asset": "666fd29345bf3f22fba0.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Independent wooden geometric blocks, no game artwork",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Despicable Me": {
+    "asset": "2cb49cbb567b92a77fba.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An array of unusual generic machine parts",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Minions": {
+    "asset": "b9d763b61134a192c946.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Unbranded abstract toy shapes",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Cars": {
+    "asset": "a715b3836e5624619fbb.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An unbranded road racing track",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Monsters, Inc.": {
+    "asset": "09b5c1ed98346c9f0e62.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A row of colorful plain doors",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Inside Out 2": {
+    "asset": "29fc0a287c41ec945e83.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A network of colorful emotion-themed geometric dots",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Hunger Games": {
+    "asset": "5747d2127f52b7bac323.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A forest clearing and abstract concentric target",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Hunger Games: Catching Fire": {
+    "asset": "26e38ebc2fc2e2fe48d4.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Original glowing flames and a storm cloud",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Harry Potter and the Sorcerer's Stone": {
+    "asset": "4dea812358aa6e625d5a.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Generic sparkles, rings and a candlelit window",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Harry Potter and the Prisoner of Azkaban": {
+    "asset": "6b515d9b2c2c723b76fa.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A distant, unrelated medieval castle",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Harry Potter and the Deathly Hallows – Part 2": {
+    "asset": "4a38fc676454c37a1826.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Storm clouds over an independent gothic landscape",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Avatar": {
+    "asset": "e7c0c68529c54bc59e51.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An imaginary luminous woodland, no recognizable franchise species",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Avatar: The Way of Water": {
+    "asset": "31cf5ba52a4d5637210f.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent underwater reef",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Barbie": {
+    "asset": "e80222d40d5c94c81562.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Geometric pink room and original wooden toys; no dolls or logos",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Home Alone": {
+    "asset": "5b2dfa2405ff90daeb89.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independently designed snowy suburban house",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Polar Express": {
+    "asset": "e9524ff13d1402d23c13.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Snow-covered rail tracks and distant light",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Greatest Showman": {
+    "asset": "9937f9fc3d34122a0e28.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An original theater marquee and theatrical lights",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Karate Kid": {
+    "asset": "d84b8dd204760de90910.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent martial-arts training space",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Mission: Impossible – Fallout": {
+    "asset": "02c18610abe4dbffd95a.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Unbranded aircraft and abstract trajectories",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Fast and the Furious": {
+    "asset": "926f3fe07916e7b14fdd.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Independent track with two generic racing silhouettes",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Fast Five": {
+    "asset": "b0024f5886b501c15772.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An unbranded winding race circuit",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Mummy": {
+    "asset": "e86c97dc71cdf600e1fd.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An original ancient sandstone ruin",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Bourne Identity": {
+    "asset": "a3cd2e8d97b4ce2e348d.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A grouping of abstract identity documents",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Transformers": {
+    "asset": "800d6a745f13be307b6a.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An unbranded collection of metallic gears",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|A Quiet Place": {
+    "asset": "df8e5c6c36cce5c9e3ff.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A minimal sound wave and a muted microphone",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Pursuit of Happyness": {
+    "asset": "468ee6e4178eabf1e31b.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent sunlit skyline and a path",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Forrest Gump": {
+    "asset": "e768191cb42799a79ca0.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A quiet path crossing a green landscape",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Shawshank Redemption": {
+    "asset": "76f07b35193131643ed4.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "A barred window and beam of hopeful light",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Green Mile": {
+    "asset": "9c3d70efe2c36992e28c.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An abstract corridor with distant light",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Devil Wears Prada": {
+    "asset": "53993e28b9048f514f7a.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent arrangement of fashion sketches",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Mean Girls": {
+    "asset": "b3b625fc1c98fbe74103.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An original arrangement of handwritten note cards",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Clueless": {
+    "asset": "3c21ca3cedfd59f27a91.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Abstract fashion swatches and empty photos",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Legally Blonde": {
+    "asset": "56c6f657f7ce82fac1b8.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An independent law desk with abstract balance shapes",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Notebook": {
+    "asset": "439a8660df90e66cb8d5.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An original notebook and paper photographs",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|10 Things I Hate About You": {
+    "asset": "79590f003e50484aef68.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "An arrangement of paper notes and stationery",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|Crazy Rich Asians": {
+    "asset": "1addd9e5f67d0c5a4bb1.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Original luxury courtyard and tropical foliage",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
+  },
+  "movies|The Parent Trap": {
+    "asset": "eee3fa636cacff400e1a.webp",
+    "creator": "DraftRoom / original editorial illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-film-illustrations.py",
+    "evidence": "Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.",
+    "creationPromptSummary": "Two matching geometric game pieces side by side",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Original, nonofficial thematic illustration; not a film still or poster."
   }
 }
