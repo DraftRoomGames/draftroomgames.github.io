@@ -81,3 +81,11 @@
 .br-review-label{font:700 11px 'Courier New',monospace;color:var(--muted)}
 .br-list-review>.sub{margin-top:14px}
 @media(max-width:700px){.br-holistic{grid-template-columns:1fr;gap:16px}.br-list-review{padding:14px}}
+
+/* Daily ticket: one distinct, compact entry point, not another setup form. */
+.br-daily{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,250px);align-items:center;gap:18px;padding:18px 20px;margin:0 0 28px;border:1px solid var(--ink);border-left:5px solid var(--accent);background:var(--panel)}
+.br-daily h2{margin:4px 0 6px}
+.br-daily p{font-size:13px;color:var(--muted);margin:0}
+.br-daily-actions{display:grid;gap:8px}
+#rank-app .br-secondary{min-height:44px}
+@media(max-width:700px){.br-daily{grid-template-columns:1fr;padding:14px;gap:12px}.br-intro h1{font-size:clamp(36px,11vw,52px)!important}.br-game-header{align-items:flex-start;flex-wrap:wrap}.br-result-hero{flex-wrap:wrap;align-items:flex-start}.br-score{margin-left:auto}.br-current .br-art{height:clamp(135px,43vw,210px)}.br-list-head{flex-wrap:wrap}.br-holistic,.br-setup,.br-board{min-width:0}.br-current h2{overflow-wrap:anywhere}}

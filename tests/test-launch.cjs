@@ -20,7 +20,7 @@ for(const p of ['index.html','blind-ranking.html','about.html','privacy.html']){
  assert(html.includes('<link rel="canonical" href="'+base+(p==='index.html'?'':p)+'">'));
  assert(html.includes('name="description"')&&html.includes('property="og:image"'));
  assert(html.includes('href="./draftroom-icon.png"'));
- assert(html.includes('launch.css?v=50'));
+ assert(html.includes('launch.css?v=54'));
 }
 const app=fs.readFileSync('docs/app.js','utf8'),br=fs.readFileSync('docs/blind-ranking.js','utf8');
 assert(app.includes("s.categoryId==='custom'?'Custom category'")&&app.includes('tie?0:rank(s.me,order.indexOf(s.me))'));

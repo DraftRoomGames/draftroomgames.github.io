@@ -6068,5 +6068,2165 @@
     "creationPromptSummary": "Playful planetary engineering",
     "verificationDate": "2026-12-14",
     "rightsNotes": "Nonofficial thematic art; not a depiction of the character or a screenshot."
+  },
+  "properties|Dubai Sky Villa": {
+    "asset": "b30b6f2e578347b6d96a.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Italian Lake Como Villa": {
+    "asset": "680656eae484128c2295.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|London Historic Townhouse": {
+    "asset": "fb56d0f1d9807bb5aeb0.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Beverly Hills Smart Mansion": {
+    "asset": "150589e15394cb1281ce.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Paris Rooftop Residence": {
+    "asset": "5896a9eb2d10faaddbd7.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Singapore Garden Penthouse": {
+    "asset": "9b158d3660bc10eb0323.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Norwegian Fjord Retreat": {
+    "asset": "7b0ca775698a83162387.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Hawaiian Garden Estate": {
+    "asset": "722b5b48ebe65941069c.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Barcelona Modernist Villa": {
+    "asset": "d7036a4548a765fc7d37.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Vancouver Waterfront Residence": {
+    "asset": "c7ad4c840b69edd75e17.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Hollywood Hills Glass Mansion": {
+    "asset": "8996009a8c6488993436.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Miami Beach Penthouse": {
+    "asset": "22c3a16e2235dc7c87f2.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Aspen Ski Chalet": {
+    "asset": "b7c4c98f042ac15a0ef1.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Hamptons Beach Estate": {
+    "asset": "5807b7030eba8fd16655.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Tokyo Skyline Penthouse": {
+    "asset": "2bad701e3db91bcca437.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Sydney Harbour Mansion": {
+    "asset": "bc56a87a9265e85d3675.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Las Vegas Luxury Penthouse": {
+    "asset": "492f0d12f917ea846194.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|French Riviera Villa": {
+    "asset": "33bc961b8e89289e2971.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Hawaii Oceanfront Villa": {
+    "asset": "906daaaa7c5a66f52f12.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Bora Bora Overwater Bungalow": {
+    "asset": "cbb819a273db891f048e.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|New York Central Park Penthouse": {
+    "asset": "419f88c511e7e018d8a6.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Palm Springs Desert Mansion": {
+    "asset": "e62753757bdec10892c4.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Lake Tahoe Waterfront Lodge": {
+    "asset": "3d9ecb9dbd9b8a2631b1.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Tuscany Vineyard Estate": {
+    "asset": "b592ce149996d4c6d53b.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|San Diego Coastal Mansion": {
+    "asset": "a8c9887b1629dff08fc4.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Cape Town Oceanview Villa": {
+    "asset": "032aac00b7e80e289a2d.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Colorado Mountain Mansion": {
+    "asset": "4293b8e5fd7d3ebc629c.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Dubai Palm Jumeirah Villa": {
+    "asset": "b754338c2c99b7bc4db0.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Santorini Infinity-Pool Villa": {
+    "asset": "4528d95557978ef4636f.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Paris Eiffel Tower Penthouse": {
+    "asset": "57ac8653704682dc94d6.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|London Kensington Mansion": {
+    "asset": "209c070c5c56597dff72.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Carmel-by-the-Sea Cottage Estate": {
+    "asset": "3054d9f1bd3733ba5869.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Big Sur Glass Cliff House": {
+    "asset": "d514f491f62a5288d227.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Seattle Lake Union Floating Home": {
+    "asset": "cd9a5215219723c91cc6.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Napa Valley Vineyard Retreat": {
+    "asset": "ad4a8e8483d4c866f616.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Jackson Hole Timber Lodge": {
+    "asset": "ba2f598f5289e89f911c.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Santa Fe Adobe Courtyard Home": {
+    "asset": "4b72619de0dcd823b6cb.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Sedona Red Rock Villa": {
+    "asset": "673a1f5158e27c4ff543.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Charleston Garden Mansion": {
+    "asset": "ed393b66ab1cc74cd0a9.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Boston Beacon Hill Brownstone": {
+    "asset": "dc94e8199cbae7556d87.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Chicago Lakefront Sky Residence": {
+    "asset": "bb605ece6b36c03a82b6.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Toronto Harbour Penthouse": {
+    "asset": "f8035008bab7509db35d.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Whistler Alpine Estate": {
+    "asset": "c79ca57d9e96de2bbef3.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Québec City Historic Residence": {
+    "asset": "f8302cecfa06525089df.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Cabo San Lucas Beach Villa": {
+    "asset": "c1cb15c056e5881049ec.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Tulum Jungle Courtyard Villa": {
+    "asset": "72350e028058dc005d4b.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Rio de Janeiro Hillside Mansion": {
+    "asset": "5900767e65b8bc6f9f45.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Patagonia Wilderness Lodge": {
+    "asset": "011f62ee897533368059.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Buenos Aires Belle Époque Penthouse": {
+    "asset": "c360b337ede2409b3e06.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Copenhagen Harbour Townhouse": {
+    "asset": "83b0fa425928c006b3bd.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Stockholm Archipelago Estate": {
+    "asset": "af6460aa6dc01b1d93d9.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Finnish Lakeside Sauna Villa": {
+    "asset": "80306d8ae49adab4f9d4.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Amsterdam Canal House": {
+    "asset": "f75e98972419762369ce.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Lisbon Tiled Hillside Villa": {
+    "asset": "31265721fbfef123a0e3.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Madeira Ocean Terrace Villa": {
+    "asset": "68d3341f2345bf2234bd.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Mallorca Stone Finca": {
+    "asset": "b5f34023a2d63477bd28.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Seville Moorish Courtyard Mansion": {
+    "asset": "abf2df3c5a5554d03be5.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Provence Lavender Estate": {
+    "asset": "321cea525f8249af79d1.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Loire Valley Château": {
+    "asset": "8a664ba825e627b29128.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Amalfi Coast Lemon Grove Villa": {
+    "asset": "c1cc7f19e3a346ffbfd5.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Venice Canal Palazzo": {
+    "asset": "b41a31c1a5591243e481.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Dolomites Ski Estate": {
+    "asset": "31280cd4ddae8a9d0b7f.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Croatian Adriatic Stone Villa": {
+    "asset": "cc7ca2bad04ebe4a5d49.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Istanbul Bosphorus Yalı": {
+    "asset": "716e6770769524ac4eeb.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Marrakech Riad Estate": {
+    "asset": "eea0406becc84c746e99.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Dubai Desert Courtyard Villa": {
+    "asset": "0d0ed91979cfff0b87bc.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Hong Kong Victoria Peak Mansion": {
+    "asset": "295f7528c59da433baf1.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Seoul Hanok Courtyard Residence": {
+    "asset": "780d22d6923b44ecd66b.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Kyoto Bamboo Garden Estate": {
+    "asset": "9c127bb0f7d7335ef7fe.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|New Zealand Lakeside Glass Lodge": {
+    "asset": "ca69c30548ef3665c6b0.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Tasmania Coastal Retreat": {
+    "asset": "f5a4e8c9c794611b8b14.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "properties|Cape Winelands Vineyard Villa": {
+    "asset": "d88afe34ce5e526da88e.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined architectural concept",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Minimalist white battlestation": {
+    "asset": "f44819bd22927b17d927.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Neon cyberpunk setup": {
+    "asset": "86ba4c91d93552616ed7.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|4K OLED cinematic setup": {
+    "asset": "b3bb5dad1d2149135008.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Ultrawide productivity rig": {
+    "asset": "3b5dfb18f04095c8fda1.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Dual-PC streaming studio": {
+    "asset": "9f5da3746db978306888.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Wood-and-plants setup": {
+    "asset": "16ea015d4884ad312af6.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Compact esports station": {
+    "asset": "92d714048b2909928d11.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Cozy console lounge": {
+    "asset": "5d07661d099a07dd8920.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|VR room-scale arena": {
+    "asset": "6c5720aebb8481bca3c2.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Handheld gaming den": {
+    "asset": "f95e4b02d3f8189fbf10.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Retro arcade corner": {
+    "asset": "0e56bab32bb249dd9751.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Flight-simulator cockpit": {
+    "asset": "9bd24d0e1225bb4ae455.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Mechanical-keyboard workshop": {
+    "asset": "ccd7aee1452d53265363.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Black stealth rig": {
+    "asset": "a2c972663233458d525f.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Pastel cozy setup": {
+    "asset": "3e8538b6b487043c269d.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Wall-mounted battle station": {
+    "asset": "f1eb1eaf15adcda00b88.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Standing-desk gaming rig": {
+    "asset": "e660b75d0f57c9f556cb.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Home theater console setup": {
+    "asset": "f8b6458a6c37ef2515ec.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Water-cooled showcase PC": {
+    "asset": "84de6fa2b27728d7b6cf.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|RGB spaceship setup": {
+    "asset": "709de4176d505885969f.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Laptop travel setup": {
+    "asset": "3b89998d09764c462bde.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Four-player couch co-op": {
+    "asset": "73bb60bacd31c4d8f7b8.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Retro CRT console setup": {
+    "asset": "702782ed7191f36d4208.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Anime-themed setup": {
+    "asset": "cde0dc0548b81966dde7.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Audiophile gaming desk": {
+    "asset": "6e9748ba6110f222e242.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Sunlit corner office": {
+    "asset": "e28e4b87bc08d892a097.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Industrial loft station": {
+    "asset": "7dd7f2e9d7e2579b4fad.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Space-saving corner rig": {
+    "asset": "ab4fd409ff2138af6559.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Gaming room with snack bar": {
+    "asset": "da2d2da23bce2b028bb3.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Curved dual-ultrawide station": {
+    "asset": "1fdc58415d85c6c0d3e6.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Compact OLED command desk": {
+    "asset": "f1bbc728d295e6933dd7.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Esports LAN duo": {
+    "asset": "eb47266af5eb3b2e5ff7.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Four-seat LAN room": {
+    "asset": "024bd977c6eab44c2b13.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Three-seat console hangout": {
+    "asset": "e2c0a703465bfe1ebd8b.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Projector gaming theater": {
+    "asset": "baed5f7a39916363cbee.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Sunset balcony gaming nook": {
+    "asset": "255cec68ea218cc2dbb0.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Mountain cabin gaming loft": {
+    "asset": "9169ee59f3c2a43bef14.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Coastal blue gaming suite": {
+    "asset": "d3be5527f94efa9c7f3c.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Japanese minimalist tatami room": {
+    "asset": "5186887d690d32cd51d8.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Stone-and-oak gaming study": {
+    "asset": "f86d1872490af448cb5b.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Glass desk showcase rig": {
+    "asset": "218e1a0654a90af0430d.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Modular pegboard station": {
+    "asset": "47c029538fa69147dd57.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Under-stair gaming nook": {
+    "asset": "d0dd82e98ac5e46f4dfa.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Loft bed gaming station": {
+    "asset": "98c496548f149c540d99.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Closet conversion battlestation": {
+    "asset": "a6201bd83fad5bf8bcad.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Window-wall panoramic PC": {
+    "asset": "05b8d113b739f6a65954.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Bookshelf library gaming room": {
+    "asset": "df911999413dff91b267.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Music production gaming desk": {
+    "asset": "3b86bf8f8aa22bd4a44c.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Digital art and gaming rig": {
+    "asset": "c7618cf7bb1fe88d1668.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Video editing and gaming suite": {
+    "asset": "923291234b1c55e97955.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Podcast gaming studio": {
+    "asset": "df84cead5ef5a2cc3dcc.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Green-screen streaming room": {
+    "asset": "7e54bfd5f51ad9a7396c.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Vertical monitor battle station": {
+    "asset": "096b858bd31029786e07.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Portrait triple-monitor station": {
+    "asset": "fb09e92beb5135a1db0b.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Wall-mounted TV and PC hybrid": {
+    "asset": "1725c7759d8dcdd708e1.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Hidden-cable floating desk": {
+    "asset": "4dac2dc06ca60bdcfa55.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Floating monitor arm workstation": {
+    "asset": "abac64fd2832aa01648b.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Dual standing desks": {
+    "asset": "4754994a3c33b2d94d34.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Walking-pad gaming desk": {
+    "asset": "98ef8b36a866938cce60.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Ergonomic recliner rig": {
+    "asset": "3b4aead62cc08e0d7d3d.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Accessible adaptive-controller station": {
+    "asset": "5c0de1d51acb7d8fe010.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Wireless minimalist desk": {
+    "asset": "b2c9b625927c493211c9.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Portable LAN suitcase setup": {
+    "asset": "bc5d6078e6ff6c2941df.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Retro handheld display wall": {
+    "asset": "73fd1c45b438dfc7ed40.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Classic pinball game room": {
+    "asset": "a4c088a0f3de58333c55.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Rhythm game dance station": {
+    "asset": "fa96fa542ee1fc472ae7.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Guitar rhythm-game corner": {
+    "asset": "3df09384ec41cbd5ac15.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Fighting-game tournament station": {
+    "asset": "43fb2128a1d15c67d41d.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Mech simulator pod": {
+    "asset": "9fe69de2439cdb817409.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Train simulator cabin": {
+    "asset": "84aaebf3adc19cb65625.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Space simulator cockpit": {
+    "asset": "43d1d9064dd7f64d8c2b.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Rally simulator garage": {
+    "asset": "b6e7effe155b431d185a.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Kart racing simulator corner": {
+    "asset": "1e52b9aa93dee02a3678.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|VR mixed reality studio": {
+    "asset": "99137370318e2e5e12c6.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Portable console hotel kit": {
+    "asset": "2fdbb926c488abbea3b6.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Split-screen party den": {
+    "asset": "3d1fb805bcfd7df73e07.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|RGB desk with star ceiling": {
+    "asset": "e51558b7affc3de89c1c.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|Muted olive gaming room": {
+    "asset": "db06a64ede9c48004ef3.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "gaming_setups|All-black acoustic gaming cave": {
+    "asset": "d49b45b69b888634ce06.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Imagined room and equipment layout",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Luxury Yacht Day": {
+    "asset": "8c736bd169fbdd01e417.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Time on the water",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Private Wildlife Safari": {
+    "asset": "8578313a13156662fa89.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Wildlife and natural habitat",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|VIP Theme Park Day": {
+    "asset": "c586283468a52ebe4f93.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Amusement park adventure",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Northern Lights Experience": {
+    "asset": "5959c85047596c7bccce.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Night skies and celestial light",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Private Island Resort Day": {
+    "asset": "1f7d0990e05f602ee456.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Tropical waters and shoreline",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|VIP Concert & Music Festival": {
+    "asset": "9a5ef2f4f4cec44913f1.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Luxury Scenic Train Journey": {
+    "asset": "56d6d10d0d5fcc2880c5.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "A scenic journey through the mountains",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Courtside Basketball Finals": {
+    "asset": "949258c1ee5d68db3527.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Live sporting event",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Private Ancient Wonders Tour": {
+    "asset": "843c6d348929eb341ad5.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Architectural heritage",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Private Culinary Tour": {
+    "asset": "b43e333a40f3ecb3f360.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Culinary experience",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Broadway Opening Night": {
+    "asset": "e3c128a8820f6e62b6a4.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Private Aquarium Tour": {
+    "asset": "54377271ca43bb88ebc2.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Underwater exploration",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Cherry Blossom Garden Experience": {
+    "asset": "aaebd43493b7640b0cc1.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Seasonal flowering garden",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Luxury Spa Retreat": {
+    "asset": "a9aff7e7a66ce360adde.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "A peaceful retreat",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|World-Class Museum After Hours": {
+    "asset": "66041e6406d718343d68.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Architectural heritage",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Scenic Photography Tour": {
+    "asset": "1131faf73711b1f903f9.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "A scenic landscape",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Disneyland VIP Tour": {
+    "asset": "bcf1d30fd796429a6602.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Amusement park adventure",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Universal Studios VIP Tour": {
+    "asset": "a42bab7c77285a75aad7.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Amusement park adventure",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Super Nintendo World": {
+    "asset": "61203558827eaf916fae.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Amusement park adventure",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Harry Potter Studio Tour": {
+    "asset": "e15f1950f251c0382d56.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "A production studio",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Luxury Overwater Bungalow Stay": {
+    "asset": "78825489bf8354685dbe.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Tropical waters and shoreline",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Private Island Beach Day": {
+    "asset": "0b39b154d42d925455b4.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Tropical waters and shoreline",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|World Cup Final Tickets": {
+    "asset": "1aef3c648137d1941a5a.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Live sporting event",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Super Bowl Tickets": {
+    "asset": "55c53c4edc740da9715c.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Live sporting event",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|NBA Finals Courtside Seats": {
+    "asset": "ec00cc21713fe033abef.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "A special day out",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Champions League Final Tickets": {
+    "asset": "0534c346467779810c79.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Live sporting event",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Formula 1 Monaco Grand Prix Grandstand": {
+    "asset": "93094f25da4fabf5e476.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "A motorsport circuit",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Wimbledon Centre Court Tickets": {
+    "asset": "dacdf5d300f8791fce6e.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Live sporting event",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Olympic Opening Ceremony": {
+    "asset": "ab8e3b4e65c85cd17128.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Live sporting event",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Taylor Swift Stadium Concert": {
+    "asset": "9daaaeb08e655dadf1d3.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Coachella Festival Weekend": {
+    "asset": "9596f33b0606855525b0.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Broadway Musical Night": {
+    "asset": "d147de67bd3a55f80ef2.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Safari Wildlife Viewing": {
+    "asset": "dac353ca0d9c68b44949.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Wildlife and natural habitat",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Northern Lights Viewing": {
+    "asset": "787b378c0c4aa842fe83.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Night skies and celestial light",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Cherry Blossom Festival in Japan": {
+    "asset": "d5c266de83e96c2c2a89.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|New Year's Eve in Times Square": {
+    "asset": "aebd366899354f87a55c.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Night-sky celebration",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Disney Fireworks Show": {
+    "asset": "2aa96b083111be10d127.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Luxury Cruise": {
+    "asset": "31d77ca66d6327b7dea4.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Time on the water",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Sunset Harbor Cruise": {
+    "asset": "50f3c99ff08ad82ee4c3.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Time on the water",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Private Movie Theater Night": {
+    "asset": "9067137b27c7a9915e41.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Light from a cinema projection",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Five-Star Resort Spa": {
+    "asset": "0f0476cdc965dfb9ddfc.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "A peaceful retreat",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Rooftop Dinner with Skyline Views": {
+    "asset": "7e1ef8eea1fdf7458c95.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Culinary experience",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Private Chef Tasting Menu": {
+    "asset": "c10f269c394e77cad645.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Culinary experience",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|All-You-Can-Eat Dessert Experience": {
+    "asset": "3e2700234eb2fd026235.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Culinary experience",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Italian Pasta-Making Class": {
+    "asset": "82fd9ac31358de48ebb4.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Culinary experience",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Japanese Sushi-Making Class": {
+    "asset": "22c84482f8413ec5fae3.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Culinary experience",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Chocolate Factory Tour": {
+    "asset": "367a4e87631db048e9ad.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Culinary experience",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Maldives Beach Resort Stay": {
+    "asset": "cc15b4bd2f5c0280d422.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Tropical waters and shoreline",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Hawaiian Luau": {
+    "asset": "053d8e321f7b1dde9eac.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "A tropical evening gathering",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Louvre Private Tour": {
+    "asset": "257444e842c32c5a9f70.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Architectural heritage",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Grand Mosque Architectural Tour": {
+    "asset": "b629317575c2d3e7c412.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Architectural heritage",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Universal Orlando Epic Universe": {
+    "asset": "fb22da9ba784a2d43d76.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Amusement park adventure",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Disney World Magic Kingdom": {
+    "asset": "e3160c2122fc8282166a.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Amusement park adventure",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Dubai Fountain Show": {
+    "asset": "3a07e71c392f5f87475d.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Las Vegas Sphere Show": {
+    "asset": "a1212d8eb996e17783f9.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|New York Broadway Experience": {
+    "asset": "7a996846232e3bcb50df.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Stage lighting and live entertainment",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|San Diego Zoo VIP Tour": {
+    "asset": "9f823aa3c30a1107d398.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Wildlife and natural habitat",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Monterey Bay Aquarium": {
+    "asset": "1b62401cf55fa4f733c5.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Underwater exploration",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Warner Bros. Studio Tour": {
+    "asset": "8b1ea33d7fc0f0895a31.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Amusement park adventure",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Escape Room Championship": {
+    "asset": "524b66f7d5828b0bc2d9.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "An intricate puzzle",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|VR Arcade Experience": {
+    "asset": "7b624fe169d6eae0088d.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Immersive virtual space",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Beachfront Villa Weekend": {
+    "asset": "16ac2310e4512419d962.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Tropical waters and shoreline",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Mountain Chalet Weekend": {
+    "asset": "f92540b412d3e59dcf90.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "A mountain landscape",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Luxury Hotel Breakfast Buffet": {
+    "asset": "52fc751bc4cabc03d7a5.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Culinary experience",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
+  },
+  "activities|Stargazing Observatory Experience": {
+    "asset": "00eac70b4877143f409a.svg",
+    "creator": "DraftRoom / original editorial vector illustration",
+    "license": "Original programmatic artwork; no third-party source artwork",
+    "source": "tools/build-extra-art.py",
+    "evidence": "Item-specific thematic subject and independent procedural SVG primitives; no image model, reference images, official art, character likenesses or logos.",
+    "creationPromptSummary": "Night skies and celestial light",
+    "verificationDate": "2026-12-14",
+    "rightsNotes": "Nonofficial thematic art; imagined designs do not represent an actual property or branded product."
   }
 }

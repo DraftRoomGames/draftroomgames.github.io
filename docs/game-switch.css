@@ -4,3 +4,4 @@
 .game-switch a:hover,.game-switch a:focus-visible{color:var(--ink)}
 .game-switch a[aria-current=page]{color:var(--accent);border-bottom-color:var(--accent)}
 @media(max-width:700px){.game-switch{padding:0 16px;gap:20px}}
+@media(max-width:420px){.game-switch{gap:12px;flex-wrap:wrap}.game-switch a{font-size:12px;padding:12px 0 10px;min-height:44px}}

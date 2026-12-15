@@ -9,7 +9,7 @@ window.DraftImages=(()=>{
  function show(el,category,name,desc='',compact=false){
   if(!el||!name)return;
   const src=url(category,name);
-  if(src){const img=document.createElement('img');img.alt='Artwork for '+name;img.decoding='async';img.src=src;img.referrerPolicy='no-referrer';el.replaceChildren(img);el.hidden=false;return;}
+  if(src){const img=document.createElement('img');img.alt='Artwork for '+name;img.decoding='async';if(compact)img.loading='lazy';img.src=src;img.referrerPolicy='no-referrer';el.replaceChildren(img);el.hidden=false;return;}
   // Host-created categories are not built-in assets. Never send their private text to image services.
   const card=document.createElement('div');card.className='art-card art-custom'+(compact?' compact':'');
   const label=document.createElement('strong');label.textContent=name;const detail=document.createElement('span');detail.textContent=desc||'Custom item';card.append(label,detail);el.replaceChildren(card);el.hidden=false;

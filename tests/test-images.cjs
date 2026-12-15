@@ -13,7 +13,7 @@ for(const key of expect){
  assert.equal(DraftImages.url(cat,name.join('|')),'./artwork/'+row.asset,key);
  const bytes=fs.readFileSync('docs/artwork/'+row.asset);
  if(row.asset.endsWith('.svg')){
-  assert(row.status==='original'&&row.source==='tools/build-entertainment-art.py',key);
+  assert(row.status==='original'&&['tools/build-entertainment-art.py','tools/build-extra-art.py'].includes(row.source),key);
   assert(/^[a-f0-9]{20}\.svg$/.test(row.asset),key);
   const svg=bytes.toString('utf8');
   assert(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480"'),key);
@@ -38,7 +38,7 @@ assert.deepEqual(new Set(fs.readdirSync('docs/artwork')),new Set(Object.values(i
 assert(!fs.existsSync('docs/image-cache')&&!fs.existsSync('docs/expanded-images'));
 assert(!DraftImages.url('custom','test'));
 for(const p of ['index.html','blind-ranking.html']){
- const s=fs.readFileSync('docs/'+p,'utf8');assert(s.includes('artwork-index.js'));assert(!/image-cache|image-references|setup-photos|expansion-images/.test(s));
+ const s=fs.readFileSync('docs/'+p,'utf8');assert(s.includes(p==='index.html'?'artwork-index.js':'solo-catalog.js'));assert(!/image-cache|image-references|setup-photos|expansion-images/.test(s));
 }
 for(const f of ['images.js','blind-ranking.js'])assert(!/https?:\/\/|DraftLocalImages|DraftImageReferences|DraftExpandedImageReferences/.test(fs.readFileSync('docs/'+f,'utf8')),f);
 const brand={'draftroom-icon.png':'7ab4adbd7271cc5a7117f70c24262cb8f4e11e6b755dd0515a4ec61f669de299','draftroom-social.png':'5a7c3c9f70bde71d2c81b6d2932e8830ceccdd435e143594f719fb4ab55c0010'};
