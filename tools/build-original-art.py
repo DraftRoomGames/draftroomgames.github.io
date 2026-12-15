@@ -212,7 +212,7 @@ def main():
  (ROOT/'docs/artwork-licenses.json').write_text(json.dumps(inventory,ensure_ascii=False,separators=(',',':'))+'\n')
  # Remove superseded local files, never resurrect retired source images.
  used={v['asset'] for v in inventory.values()}
- for p in OUT.glob('*.webp'):
-  if p.name not in used:p.unlink()
+ for p in OUT.iterdir():
+  if p.suffix in ('.webp','.svg') and p.name not in used:p.unlink()
  print('Artwork entries:',len(inventory),'new originals:',created,'licensed:',sum(v['status']=='verified-third-party' for v in inventory.values()))
 if __name__=='__main__':main()

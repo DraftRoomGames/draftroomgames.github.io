@@ -12,7 +12,17 @@ for(const key of expect){
  assert(['original','verified-third-party'].includes(row.status),key);
  assert.equal(DraftImages.url(cat,name.join('|')),'./artwork/'+row.asset,key);
  const bytes=fs.readFileSync('docs/artwork/'+row.asset);
- assert.equal(bytes.subarray(0,4).toString(),'RIFF',key);
+ if(row.asset.endsWith('.svg')){
+  assert(row.status==='original'&&row.source==='tools/build-entertainment-art.py',key);
+  assert(/^[a-f0-9]{20}\.svg$/.test(row.asset),key);
+  const svg=bytes.toString('utf8');
+  assert(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480"'),key);
+  // Static local vectors only: no script, event, embedded image, external resource, link or HTML.
+  assert(!/<(?:script|foreignObject|image|use|style|a)\b|<!|\bon[a-z]+\s*=|\b(?:href|src)\s*=|javascript:|data:|https?:\/\/(?!www\.w3\.org\/2000\/svg")/i.test(svg),key);
+  for(const match of svg.matchAll(/url\(([^)]*)\)/g))assert(/^#[a-z]+$/.test(match[1]),key);
+  for(const match of svg.matchAll(/<\/?([a-zA-Z]+)\b/g))assert(['svg','defs','linearGradient','radialGradient','stop','clipPath','g','path','circle','ellipse','rect','polygon','polyline','text'].includes(match[1]),key);
+  assert(row.creationPromptSummary&&row.rightsNotes,key);
+ }else assert.equal(bytes.subarray(0,4).toString(),'RIFF',key);
  assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),row.sha256,key);
  if(row.status==='verified-third-party'){
   assert(/^https:\/\/creativecommons\.org\/(?:licenses\/(?:by|by-sa)\/[234]\.0|publicdomain\/(?:zero|mark)\/1\.0)\/$/.test(row.licenseUrl),key);
@@ -38,6 +48,10 @@ function media(dir){for(const ent of fs.readdirSync(dir,{withFileTypes:true})){c
  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'),brand[ent.name]);
 }}
 media('docs');
+const upgraded=Object.values(inventory).filter(x=>['marvel','anime','pokemon','games'].includes(x.category));
+assert.equal(upgraded.length,434);
+assert(upgraded.every(x=>x.asset.endsWith('.svg')&&x.status==='original'));
+assert.equal(new Set(upgraded.map(x=>x.asset)).size,upgraded.length);
 const credits=JSON.parse(fs.readFileSync('docs/artwork-credits-data.json'));
 const credited=Object.values(inventory).filter(x=>x.status==='verified-third-party');
 assert.equal(credits.statistics['verified-third-party'],credited.length);

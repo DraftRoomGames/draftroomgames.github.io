@@ -4,7 +4,7 @@
 window.DraftImages=(()=>{
  function url(category,name){
   const file=window.DraftArtwork?.[category+'|'+name];
-  return typeof file==='string'&&/^(?:[a-f0-9]{20}|verified-[a-z0-9-]+)\.webp$/.test(file)?'./artwork/'+file:null;
+  return typeof file==='string'&&/^(?:[a-f0-9]{20}\.(?:webp|svg)|verified-[a-z0-9-]+\.webp)$/.test(file)?'./artwork/'+file:null;
  }
  function show(el,category,name,desc='',compact=false){
   if(!el||!name)return;
