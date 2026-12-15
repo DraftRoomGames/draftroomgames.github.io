@@ -29,13 +29,21 @@ function flattenV2(records){
  }
  return flat;
 }
+async function reviewerToken(){
+ const direct=process.env.DRAFTROOM_FEEDBACK_REVIEW_TOKEN;
+ if(direct)return direct;
+ const refresh=process.env.DRAFTROOM_FEEDBACK_REVIEW_REFRESH_TOKEN;
+ if(!refresh)throw Error('Private public-site feedback inbox requires a restricted reviewer credential (feedbackReviewer claim). Use an authorized aggregate export until configured.');
+ const payload=await json('https://securetoken.googleapis.com/v1/token?key='+encodeURIComponent(config.apiKey),{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({grant_type:'refresh_token',refresh_token:refresh})});
+ if(typeof payload.id_token!=='string')throw Error('Reviewer token refresh failed.');
+ return payload.id_token;
+}
 async function collect(){
  // A short-lived reviewer token with the feedbackReviewer custom claim is required.
  // Never fall back to broad anonymous reads or log credentials. Use only the dedicated inbox.
- const token=process.env.DRAFTROOM_FEEDBACK_REVIEW_TOKEN;
- if(!token)throw Error('Private public-site feedback inbox requires DRAFTROOM_FEEDBACK_REVIEW_TOKEN (feedbackReviewer claim). Use an authorized aggregate export until configured.');
+ const token=await reviewerToken();
  const records=await json(config.databaseURL+'/ratingFeedbackV2.json?auth='+encodeURIComponent(token));
  return aggregate(flattenV2(records));
 }
 if(require.main===module)(async()=>{const result=process.argv[2]?(() => {const data=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));return aggregate(Object.values(data||{}).some(r=>r?.item)?data:flattenV2(data));})():await collect();console.log(JSON.stringify(result,null,2));})().catch(e=>{console.error(e.message);process.exitCode=1;});
-module.exports={aggregate,collect,hash,flattenV2};
+module.exports={aggregate,collect,hash,flattenV2,reviewerToken};

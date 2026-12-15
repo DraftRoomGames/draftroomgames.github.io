@@ -1,0 +1,7 @@
+.practice-credits{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 22px}
+.practice-credits>div{display:grid;gap:5px;padding:14px 18px;border:1px solid var(--line);background:var(--panel)}
+.practice-credits b{font:700 30px/1.2 'Courier New',monospace}
+.practice-credits small{color:var(--muted)}
+.practice-lot{display:grid;place-items:center;min-height:190px;background:#e6c568;color:#262c26;font:100px Georgia,serif;border:1px solid var(--ink)}
+.practice-link{display:block;text-align:center;background:var(--accent);color:var(--dark-on-accent,#fffdf7);padding:14px;text-decoration:none;margin-bottom:10px}
+.br-replay button{width:100%}

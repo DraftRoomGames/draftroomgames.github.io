@@ -89,3 +89,32 @@
 .br-daily-actions{display:grid;gap:8px}
 #rank-app .br-secondary{min-height:44px}
 @media(max-width:700px){.br-daily{grid-template-columns:1fr;padding:14px;gap:12px}.br-intro h1{font-size:clamp(36px,11vw,52px)!important}.br-game-header{align-items:flex-start;flex-wrap:wrap}.br-result-hero{flex-wrap:wrap;align-items:flex-start}.br-score{margin-left:auto}.br-current .br-art{height:clamp(135px,43vw,210px)}.br-list-head{flex-wrap:wrap}.br-holistic,.br-setup,.br-board{min-width:0}.br-current h2{overflow-wrap:anywhere}}
+.br-daily-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px;color:var(--ink);font:12px 'Courier New',monospace}
+.br-daily-stats b{font-size:17px;color:var(--accent)}
+.br-compare{border:1px solid var(--line);padding:20px;margin:20px 0;background:var(--panel);display:grid;gap:10px}
+.br-compare p{font-size:14px;line-height:1.5}
+.br-compare form{display:grid;gap:8px}
+.br-compare form>div{display:flex;gap:8px;align-items:center}
+.br-compare input{min-width:0;flex:1;font-size:16px}
+.br-compare [role=status]{color:var(--accent);font-weight:700}
+@media(max-width:700px){
+  #rank-app{padding-top:14px}
+  .br-game-header{flex-wrap:nowrap;align-items:center;gap:8px;margin-bottom:12px;padding-bottom:10px}
+  #rank-app .br-game-header h1{font-size:clamp(23px,6.4vw,32px)!important}
+  .br-progress{min-width:82px;max-width:90px}
+  .br-current{grid-template-columns:82px minmax(0,1fr);text-align:left;gap:6px 12px;align-items:center;padding:10px;position:static}
+  .br-current>.br-kicker{grid-column:2;align-self:end}
+  .br-current .br-art{grid-column:1;grid-row:1/span 4;height:100%;min-height:94px;max-height:120px}
+  .br-current h2{grid-column:2;margin:0;line-height:1.1}
+  .br-current h2 strong{font-size:23px}
+  .br-current h2 small{font-size:13px;margin-top:3px}
+  .br-current p{grid-column:2;font-size:12px;margin:0}
+  .br-board{gap:12px}
+  .br-list-head{margin-bottom:6px}
+  #rank-app .br-list-head h2{font-size:22px}
+  #rank-app .br-slot{min-height:48px;grid-template-columns:37px minmax(0,1fr) auto;gap:8px}
+  .br-compare{padding:14px}
+  .br-compare form>div{flex-wrap:wrap}
+  .br-compare input{width:100%}
+  #rank-app .br-replay{max-width:none}
+}

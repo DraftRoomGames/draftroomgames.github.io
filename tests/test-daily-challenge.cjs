@@ -23,11 +23,11 @@ for(const day of ['2026-12-14','2026-12-15','2027-01-01','2027-01-02']){
 }
 assert.notDeepEqual(D.start('2026-12-14').seen,D.start('2026-12-16').seen);
 const d={shareKind:'ranking',shareCategory:'music',shareCount:'10',shareScore:'85.6',shareDay:'2026-12-14',room:'ROOMPRIVATE',name:'NAMEPRIVATE'};
-assert.match(shareData(d).text,/2026-12-14 UTC/);assert(shareData(d).url.endsWith('#daily'));
+assert.match(shareData(d).text,/2026-12-14 UTC/);assert(shareData(d).url.endsWith('daily-challenge.html'));
 assert.equal(cardData(d).value,'85.6');assert.equal(cardData(d).date,'2026-12-14 UTC');
 assert(!JSON.stringify(cardData({...d,shareKind:'auction',shareCategory:'PRIVATE LABEL',shareRank:'1',shareTotal:'4'})).includes('PRIVATE'));
 const painted=[];const canvas={getContext:()=>({fillRect(){},strokeRect(){},fillText(s){painted.push(s);},measureText(s){return{width:s.length*55};}})};
-assert(drawCard(canvas,d));assert.deepEqual([canvas.width,canvas.height],[1200,630]);assert(painted.includes('85.6')&&painted.includes('2026-12-14 UTC'));
+assert(drawCard(canvas,d));assert.deepEqual([canvas.width,canvas.height],[1080,1080]);assert(painted.includes('85.6')&&painted.includes('2026-12-14 UTC'));
 assert(!painted.some(x=>x.includes('PRIVATE')));
 const html=fs.readFileSync('docs/blind-ranking.html','utf8');
 const scripts=[...html.matchAll(/<script defer src="\.\/([^"?]+)\?v=\d+"/g)].map(m=>m[1]);

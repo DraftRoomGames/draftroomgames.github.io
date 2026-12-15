@@ -1,0 +1,9 @@
+.fr-share-label{display:grid;gap:7px;font-size:13px;font-weight:700}
+.fr-share{display:flex;align-items:stretch;gap:6px}
+.fr-share input{min-width:0;flex:1;width:auto;font:12px monospace}
+.fr-share button{flex:none}
+.fr-leaderboard{list-style:none;padding:0!important;margin:0!important}
+.fr-leaderboard li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+#fr-import{display:grid;gap:8px}
+#fr-error{margin:0;color:var(--accent);border:0;padding:0}
+.br-breakdown summary{cursor:pointer;margin-bottom:12px}

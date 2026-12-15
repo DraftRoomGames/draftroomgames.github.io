@@ -20,13 +20,13 @@ for(const p of ['index.html','blind-ranking.html','about.html','privacy.html']){
  assert(html.includes('<link rel="canonical" href="'+base+(p==='index.html'?'':p)+'">'));
  assert(html.includes('name="description"')&&html.includes('property="og:image"'));
  assert(html.includes('href="./draftroom-icon.png"'));
- assert(html.includes('launch.css?v=54'));
+ assert(html.includes('launch.css?v=56'));
 }
 const app=fs.readFileSync('docs/app.js','utf8'),br=fs.readFileSync('docs/blind-ranking.js','utf8');
 assert(app.includes("s.categoryId==='custom'?'Custom category'")&&app.includes('tie?0:rank(s.me,order.indexOf(s.me))'));
 assert(br.includes('data-share-kind="ranking"')&&br.includes('result.score.toFixed(1)'));
 const sitemap=fs.readFileSync('docs/sitemap.xml','utf8');
-assert.equal((sitemap.match(/<loc>/g)||[]).length,5);
+assert.equal((sitemap.match(/<loc>/g)||[]).length,11);
 assert(!sitemap.includes('?room='));
 console.log('PASS: public metadata, voluntary Patreon links, canonical-only result sharing and private custom labels.');
 (async()=>{

@@ -17,3 +17,15 @@
 @media(max-width:700px){.site-footer{padding:18px 16px}.public-info{padding:24px 16px 35px}.site-footer nav{gap:12px}}
 .result-share button,#rank-app .result-share button{min-height:44px;max-width:100%}
 .result-share [role=status]{flex-basis:100%;text-align:center}
+.game-directory{display:flex;gap:12px 18px;flex-wrap:wrap;margin:18px 0 8px;align-items:center}
+.game-directory a{font-size:13px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.game-directory strong{font:700 11px 'Courier New',monospace;text-transform:uppercase;letter-spacing:.07em}
+.topic-page{max-width:820px;margin:0 auto;padding:30px 30px 46px;line-height:1.6}
+.topic-page h1{font-size:clamp(36px,6vw,64px);line-height:1.04;letter-spacing:-.045em;margin:10px 0 20px}
+.topic-page h2{font:400 27px Georgia,serif;margin:24px 0 8px}
+.topic-page .topic-lede{font-size:18px;max-width:650px}
+.topic-page .topic-play{display:inline-flex;align-items:center;min-height:48px;background:var(--accent);color:var(--dark-on-accent,#fffdf7);font-weight:700;text-decoration:none;padding:12px 22px;margin:20px 0}
+.topic-page .topic-rules{border:1px solid var(--line);background:var(--panel);padding:18px 22px;margin:12px 0}
+.topic-page ol{padding-left:20px}
+.topic-page li+li{margin-top:8px}
+@media(max-width:700px){.topic-page{padding:24px 16px 36px}.game-directory a{display:inline-flex;align-items:center;min-height:44px}.site-footer nav a{min-height:44px;display:inline-flex;align-items:center}.result-share{justify-content:stretch}.result-share button{flex:1 1 140px}input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important}}
