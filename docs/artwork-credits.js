@@ -5,7 +5,7 @@
  function node(tag,txt){const n=document.createElement(tag);if(txt!=null)n.textContent=txt;return n;}
  function link(text,url){const a=node('a',text);if(!/^https:\/\/(?:commons\.wikimedia\.org|creativecommons\.org)\//.test(url||''))return node('span',text);a.href=url;a.rel='noopener noreferrer';return a;}
  try{
-  const response=await fetch('./artwork-credits-data.json?v=54',{credentials:'same-origin'});if(!response.ok)throw Error('Credits unavailable');
+  const response=await fetch('./artwork-credits-data.json?v=57',{credentials:'same-origin'});if(!response.ok)throw Error('Credits unavailable');
   const data=await response.json();
   let limit=36;
   function render(){
