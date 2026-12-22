@@ -127,3 +127,4 @@
  .br-current .br-art:has(img[src*="/verified-"]){min-height:108px;max-height:148px;background:#181a18}
  .br-current .br-art img[src*="/verified-"]{object-fit:cover;object-position:50% 32%}
 }
+.br-current .br-art img[src*="/verified-print-"]{object-fit:contain;object-position:center}
