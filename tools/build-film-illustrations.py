@@ -329,23 +329,21 @@ def generate(name,kind,palette,subject,path):
    d.rounded_rectangle((112,90,608,326),radius=90,outline=cream,width=5)
    d.rounded_rectangle((134,111,586,305),radius=77,outline=gold,width=3)
    line([(360,111),(360,305)],accent,3);ell(320,167,400,247,None,cream,3);line([(154,208),(566,208)],accent,2)
- # Small typography; retain exact identity without copying type from movie marketing.
- rect(0,385,W,H,bg);rect(25,383,695,385,gold)
- f=ImageFont.truetype(font,31)
- while d.textlength(name,font=f)>663 and f.size>18:f=ImageFont.truetype(font,f.size-1)
- d.text((28,400),name,font=f,fill=cream)
- d.text((30,446),'DRAFTROOM  /  ORIGINAL EDITORIAL ILLUSTRATION',font=ImageFont.truetype(mono,12),fill=accent)
+ # Game UI already provides the title. Do not embed duplicate labels or credits.
+ im=im.crop((0,0,W,384))
  im.save(path,'WEBP',quality=84,method=4)
 def main():
  record=ROOT/'tools/original-concepts.json'; data=json.loads(record.read_text())
  inv=json.loads((ROOT/'docs/artwork-licenses.json').read_text())
+ photos=json.loads((ROOT/'tools/verified-art.json').read_text())
  n=0
  for name,(kind,palette,subject) in DESIGNS.items():
   key='movies|'+name
-  if key not in inv or key in data:continue
-  filename=hashlib.sha256((key+'|editorial-film-v1').encode()).hexdigest()[:20]+'.webp'
+  if key not in inv or key in photos:continue
+  if key in data and data[key].get("source")!="tools/build-film-illustrations.py":continue
+  filename=hashlib.sha256((key+'|film-art-v2').encode()).hexdigest()[:20]+'.webp'
   generate(name,kind,palette,subject,OUT/filename)
-  data[key]={'asset':filename,'creator':'DraftRoom / original editorial illustration','license':'Original programmatic artwork; no third-party source artwork','source':'tools/build-film-illustrations.py','evidence':'Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.','creationPromptSummary':subject,'verificationDate':'2026-12-14','rightsNotes':'Original, nonofficial thematic illustration; not a film still or poster.'}
+  data[key]={'asset':filename,'creator':'DraftRoom / original editorial illustration','license':'Original programmatic artwork; no third-party source artwork','source':'tools/build-film-illustrations.py','evidence':'Hand-selected generic visual motif rendered entirely using original geometric drawing primitives and SIL OFL licensed fonts; no image generation model, official film imagery, actor likeness, logos or copied props.','creationPromptSummary':subject,'verificationDate':'2026-12-22','rightsNotes':'Original, nonofficial thematic illustration; not a film still or poster.'}
   n+=1
  record.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
  print('Added original film illustrations:',n)

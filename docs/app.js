@@ -41,7 +41,7 @@ function bindTrades(s){
 }
 function lotInfo(s){
  const items=s.lotItems||[s.item],bundle=s.lotSize===2,masked=s.item.mystery;
- const display=x=>'<div class="lot-info">'+(s.categoryId==='mixed'?'<small>'+esc(DraftPools[x.category]?.label||'')+'</small>':'')+'<h2>'+esc(x.name)+'</h2><p>'+esc(x.description)+'</p></div>';
+ const display=x=>'<div class="lot-info">'+(s.categoryId==='mixed'?'<small>'+esc(DraftPools[x.category]?.label||'')+'</small>':'')+'<h2>'+esc(x.name)+'</h2>'+((x.category||s.categoryId)==='movies' ? '<p>'+esc(window.DraftImages?.movieDetail?.(x.name,x.description)??x.description)+'</p>' : '<p>'+esc(x.description)+'</p>')+'</div>';
  const roles=s.lotRoles?.length?'<p class="banner">Position: '+esc(s.lotRoles.join(' + '))+' · All players with room may bid.</p>':'';
  if(masked)return roles+'<div class="mystery-lot"><div class="mystery-art" aria-hidden="true">?</div><div class="stack"><h2>'+esc(s.item.name)+'</h2>'+(s.item.hints||[{category:s.category,clue:s.item.description}]).map((h,i)=>'<div class="clue-card"><div class="eyebrow">'+(bundle?'PICK '+(i+1)+' · ':'')+esc(h.category)+'</div><p>'+esc(h.clue)+'</p></div>').join('')+'<p class="sub">The identity and image unlock when the lot sells.</p></div></div>';
  if(!bundle)return roles+'<div id="item-image" class="item-image"></div>'+display(s.item);
