@@ -1,15 +1,26 @@
 'use strict';
-// Fail closed. Built-in photos and illustrations are local, audited files only.
-// No Wikipedia, poster, album-cover, trademark, image-search or network fallback.
 window.DraftImages=(()=>{
- function url(category,name){
+ function local(category,name){
   const file=window.DraftArtwork?.[category+'|'+name];
   return typeof file==='string'&&/^(?:[a-f0-9]{20}\.(?:webp|svg)|verified-[a-z0-9-]+\.webp)$/.test(file)?'./artwork/'+file:null;
+ }
+ const failed=new Set();
+ function url(category,name){
+  const fallback=local(category,name), art=window.DraftReleaseArt;
+  if(!fallback||!art?.enabled||!(category==='movies'||category.startsWith('music'))||fallback.includes('verified-print-'))return fallback;
+  const item=art.items[name],src=item?.[0];
+  if(!item||(item[2]==='poster')!==(category==='movies')||failed.has(src))return fallback;
+  return /^https:\/\/upload\.wikimedia\.org\/wikipedia\/en\/[a-f0-9]\/[a-f0-9]{2}\/[^/?#]+\.(jpg|jpeg|png|webp)$/i.test(src)?src:fallback;
+ }
+ function recover(img,category,name){
+  const fallback=local(category,name);
+  if(!fallback||img.getAttribute('src')===fallback)return false;
+  failed.add(img.getAttribute('src'));img.src=fallback;return true;
  }
  function show(el,category,name,desc='',compact=false){
   if(!el||!name)return;
   const src=url(category,name);
-  if(src){const img=document.createElement('img');img.alt='Artwork for '+name;img.decoding='async';if(compact)img.loading='lazy';img.src=src;img.referrerPolicy='no-referrer';el.replaceChildren(img);el.hidden=false;return;}
+  if(src){const img=document.createElement('img');img.alt='Artwork for '+name;img.decoding='async';if(compact)img.loading='lazy';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>recover(img,category,name),{once:true});img.src=src;el.replaceChildren(img);el.hidden=false;return;}
   // Host-created categories are not built-in assets. Never send their private text to image services.
   const card=document.createElement('div');card.className='art-card art-custom'+(compact?' compact':'');
   const label=document.createElement('strong');label.textContent=name;const detail=document.createElement('span');detail.textContent=desc||'Custom item';card.append(label,detail);el.replaceChildren(card);el.hidden=false;
@@ -575,5 +586,5 @@ window.DraftImages=(()=>{
  function movieDetail(name,description=''){
   return movieNotes.get(name)||(/^(Screen classic|Widely recognized film)/.test(description)?'':description);
  }
- return {url,show,movieDetail};
+ return {url,recover,show,movieDetail};
 })();
