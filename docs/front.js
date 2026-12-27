@@ -1,5 +1,28 @@
 'use strict';
 (()=>{
+  // Use the same room creation, CPU and auction actions as the manual lobby.
+  async function instant(button){
+    if(busy||state||auth)return;
+    if(DraftNetwork.hasSaved()){await restore();return}
+    busy=true;
+    button.disabled=true;
+    button.textContent='Starting…';
+    const note=button.closest('#front').querySelector('.quicknote');
+    note.setAttribute('role','status');
+    try{
+      const room=await DraftNetwork.api('create',{category:'nba',name:'You',cpuCount:1,playerCount:2,picks:5,credits:20});
+      auth={code:room.state.code,token:room.token};
+      state=room.state;
+      err='';
+      if(state.phase==='lobby'&&state.categoryId==='nba'&&state.players.length===2&&state.players[1].cpu){
+        state=await DraftNetwork.api('action',{...auth,action:'start',round:state.round});
+      }
+      render();scrollTop();
+    }catch(e){
+      if(state){render();error(e.message);scrollTop()}
+      else{note.textContent='Could not start the NBA draft. '+e.message;button.disabled=false;button.textContent='Play instantly →'}
+    }finally{busy=false}
+  }
   function compact(){
     const copy=document.querySelector('#app > .hero .hero-copy');
     if(copy&&!copy.querySelector('#front')){
@@ -25,6 +48,8 @@
   new MutationObserver(compact).observe(document.getElementById('app'),{childList:true});
   compact();
   document.getElementById('app').addEventListener('click',event=>{
+    const instantButton=event.target.closest('#instant');
+    if(instantButton){instant(instantButton);return}
     if(event.target.closest('[href="#create"]')){
       event.preventDefault();
       const form=document.getElementById('create');
