@@ -1,0 +1,48 @@
+.duel,.duel *{box-sizing:border-box}
+.duel{--cream:#fff8e7;--orange:#ffad55;--berry:#91c2ad;--ink:#222923;--lime:#ffcd81;font:16px/1.42 system-ui;color:var(--cream);background:var(--ink);border-radius:20px;position:relative;padding:clamp(18px,3vw,38px);overflow:hidden;isolation:isolate}
+.duel:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at right top,#3b5149,transparent 65%),linear-gradient(90deg,transparent 49.8%,#ffffff06 50%,transparent 50.2%)}
+.duel h1,.duel h2{font: bold clamp(32px,5vw,62px)/1.04 Georgia,serif;letter-spacing:-.045em;color:inherit;margin:12px 0}
+.duel p{margin:10px 0 18px;color:#e4ecf3;max-width:48ch}
+.duel .tag{font:700 12px/1.5 ui-monospace,monospace;color:var(--lime);letter-spacing:.09em;text-transform:uppercase}
+.duel .actions,.duel .strip,.duel .choices{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.duel .strip{justify-content:space-between}
+.duel .actions a,.duel button{display:inline-flex;justify-content:center;align-items:center;width:auto;min-height:46px;font:700 15px system-ui;text-decoration:none;cursor:pointer;color:var(--cream);border:1px solid #ffffff60;background:#ffffff09;box-shadow:none;border-radius:9px;padding:11px 16px;transition:transform .15s}
+.duel .actions .go,.duel button.go{background:var(--lime);border-color:transparent;color:#222923}
+.duel button:disabled{opacity:.48;cursor:default}
+.duel .actions a:hover,.duel button:enabled:hover{transform:translateY(-2px)}
+.duel a:focus-visible,.duel button:focus-visible{outline:3px solid white;outline-offset:3px}
+.duel .choices{margin-top:20px;padding-top:16px;border-top:1px solid #ffffff30;gap:10px 20px}
+.duel .choices a,.duel .strip a{color:var(--cream);font-size:14px;text-underline-offset:4px}
+#app #create details.quick-options{border:1px solid var(--line);padding:12px;border-radius:8px}
+#app #create .quick-options summary{font-weight:bold;cursor:pointer}
+#app #create .quick-options[open]{display:grid;gap:12px}
+#app #create,#app #join{scroll-margin:20px}
+body.quick{background:#f6f1e7;color:#222923;font:16px system-ui;margin:0 auto;padding:18px;max-width:870px}
+.quick header,.quick footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:6px 0 20px}
+.quick footer{font-size:13px;margin:20px 0}.quick a{color:inherit}
+.quick header a{font:bold 23px Georgia;text-decoration:none}
+.quick .duel h1{font-size:clamp(34px,6vw,55px)}
+.duel .teams{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.duel .team{padding:14px;background:#ffffff0d;border-top:4px solid var(--orange);border-radius:8px;overflow-wrap:anywhere}
+.duel .team:last-child{border-color:var(--berry)}
+.duel .team small{display:block;color:#c6d4e5;margin-top:7px}
+.duel .amount{display:inline-flex;align-items:center;gap:12px}
+.duel .amount output{font-weight:800;min-width:48px;text-align:center}
+
+@media(max-width:760px){body.quick{padding:10px}.duel .team{padding:9px;font-size:14px}.duel .amount{width:100%}.duel .actions a,.duel button{font-size:14px;padding:10px 12px}}
+#front{margin:10px 0 4px;max-width:100%;font:600 14px system-ui;color:var(--ink)}
+#front .actions,#front .choices{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#front a{color:inherit;text-underline-offset:4px}
+#front .actions a{padding:12px 14px;border:1px solid var(--line);text-decoration:none;border-radius:6px}
+#front .actions .go{background:var(--ink);color:var(--paper,#fff)}
+#front .quicknote{font:12px/1.5 monospace;margin:12px 0}
+#front .choices{gap:10px 16px;font-size:13px}
+#front a:hover{text-decoration:underline}
+.hero:has(#front) .ticket-price{font-size:0!important}
+.hero:has(#front) .ticket-price span{display:none}
+.hero:has(#front) .ticket-price:before{font:bold clamp(32px,5vw,68px) Georgia;content:'20 cr';animation:demo-bid 8s steps(1) infinite}
+.hero:has(#front) .ticket-stub{font-size:0!important}
+.hero:has(#front) .ticket-stub:after{font:700 13px monospace;content:'BID / PASS / REVEAL';animation:demo-line 8s steps(1) infinite}
+@keyframes demo-bid{0%,24%{content:'20 cr'}25%,49%{content:'14 cr'}50%,74%{content:'15 cr'}75%,100%{content:'Sold!'}}
+@keyframes demo-line{0%,24%{content:'STARTING BUDGET'}25%,49%{content:'YOU BID'}50%,74%{content:'CPU COUNTERS'}75%,100%{content:'YOU PASS · CPU WINS'}}
+@media(prefers-reduced-motion:reduce){.hero:has(#front) .ticket-price:before,.hero:has(#front) .ticket-stub:after{animation:none}}

@@ -27,7 +27,7 @@ for(const p of ['index.html','blind-ranking.html','about.html','privacy.html']){
  if(p==='privacy.html')assert(html.includes('Cloudflare Web Analytics'));
 }
 console.log('PASS: verification, analytics on public pages only, invite/session exclusions, SPA off, privacy notice.');
-for (const [page,screen] of [['twins','twinsPlay'],['twins-rematch','twinsReplay'],['twins-result','twinsDone']]){
+for (const [page,screen] of [['quick','quickPlay'],['quick-rematch','quickReplay'],['quick-result','quickDone']]){
  const url=base+'/'+page+'.html';
  assert.equal(run(url,null,false,screen).length,1);
  for(const tag of ['?room=private','#d20500-s422'])assert.equal(run(url+tag,null,false,screen).length,0);
