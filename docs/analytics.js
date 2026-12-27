@@ -2,7 +2,7 @@
 'use strict';
 (function () {
   const host='draftroomgames.github.io';
-  const paths=new Set(['/','/index.html','/blind-ranking.html','/about.html','/privacy.html','/blind-rank-songs.html','/blind-rank-movies.html','/song-auction.html','/movie-auction.html','/basketball-draft.html','/daily-challenge.html','/ranking-play.html','/ranking-replay.html','/ranking-result.html','/daily-play.html','/daily-result.html']);
+  const paths=new Set(['/twins.html','/twins-rematch.html','/twins-result.html','/','/index.html','/blind-ranking.html','/about.html','/privacy.html','/blind-rank-songs.html','/blind-rank-movies.html','/song-auction.html','/movie-auction.html','/basketball-draft.html','/daily-challenge.html','/ranking-play.html','/ranking-replay.html','/ranking-result.html','/daily-play.html','/daily-result.html']);
   function eligible(loc) {
     return loc.protocol==='https:'&&loc.hostname===host&&paths.has(loc.pathname)&&!loc.search&&!loc.hash;
   }
@@ -10,7 +10,7 @@
   if(typeof document==='undefined'||typeof location==='undefined'||!eligible(location))return;
   // Skip restored multiplayer sessions, even when the address has no room parameter.
   try {if((sessionStorage.getItem('draft-room-v7-session')||sessionStorage.getItem('draft-room-public-v1-session')))return;} catch (_) {return;}
-  const screenPaths={'/ranking-play.html':'play','/ranking-replay.html':'play','/ranking-result.html':'complete','/daily-play.html':'dailyStart','/daily-result.html':'dailyComplete'};
+  const screenPaths={'/twins.html':'twinsPlay','/twins-rematch.html':'twinsReplay','/twins-result.html':'twinsDone','/ranking-play.html':'play','/ranking-replay.html':'play','/ranking-result.html':'complete','/daily-play.html':'dailyStart','/daily-result.html':'dailyComplete'};
   if(screenPaths[location.pathname]&&document.getElementById('rank-app')?.dataset.screen!==screenPaths[location.pathname])return;
   const script=document.createElement('script');
   script.type='module';
